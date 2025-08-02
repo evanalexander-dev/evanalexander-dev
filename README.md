@@ -84,7 +84,7 @@ I'm a DevOps Engineer and Software Development student passionate about automati
 
 - 🌐 **Portfolio:** [evanalexander.dev](https://evanalexander.dev)
 - 💼 **LinkedIn:** [Connect with me](https://linkedin.com/in/evanalexander-dev)
-- 📧 **Email:** [evan@evanalexander.dev]
+- 📧 **Email:** [evan@evanalexander.dev](mailto:evan@evanalexander.dev)
 
 ---
 
